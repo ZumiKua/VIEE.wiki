@@ -1,5 +1,3 @@
-## 安装
-
 1. 请先确保你的系统安装了.NET 8.0 Runtime，若没有安装，请前往下面贴出的地址安装（选择Run desktop apps）。若你没有安装.NET 8.0 Runtime，在之后运行VieeSubtitleGenerator时也会提醒你安装。  
 [https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime)
 
