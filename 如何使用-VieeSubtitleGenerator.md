@@ -1,3 +1,7 @@
+0. **注意！** BizHawk关于存档的机制和其他模拟器不同，读取SaveState（快照）会同时覆盖你的游戏内存档（SaveRAM）！同时，它在存档时并不一定会将存档写入硬盘，而是在退出程序时才会写入。如果需要将存档立刻写入硬盘，请使用`Ctrl+S`或者通过菜单`File > Save RAM > Flush Save Ram`保存。  
+鉴于上述机制，请尽量只使用一种存档方式，例如仅使用快照或仅使用游戏内存档。因为快照机制更加稳健，不会丢失，更建议使用快照。  
+更多关于该机制的内容，请参考：[https://github.com/TASEmulators/BizHawk/issues/2175](https://github.com/TASEmulators/BizHawk/issues/2175)
+
 1. 请先确保你的系统安装了.NET 8.0 Runtime，若没有安装，请前往下面贴出的地址安装（选择Run desktop apps）。若你没有安装.NET 8.0 Runtime，在之后运行VieeSubtitleGenerator时也会提醒你安装。  
 [https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime)
 
